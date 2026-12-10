@@ -1,0 +1,122 @@
+{
+  "calendar": {
+    "dates": [],
+    "from": "string",
+    "my_follows": "number",
+    "people": "number",
+    "titles": "string",
+    "to": "string"
+  },
+  "downloads": {
+    "clients": [],
+    "downloads": [],
+    "next_cursor": "string",
+    "outside_rest": {},
+    "outside_total": "number",
+    "totals": {
+      "speed": "number",
+      "up_speed": "number"
+    }
+  },
+  "health": {
+    "metadata_server": {
+      "up": "bool"
+    },
+    "safe_mode": "bool",
+    "states": [
+      {
+        "key": "string",
+        "kind": "string",
+        "last_pass": "string",
+        "name": "string",
+        "next_pass": "string",
+        "reason": "string",
+        "since": "string",
+        "state": "string",
+        "stuck": "bool"
+      }
+    ]
+  },
+  "library_lookup": {
+    "albums": [],
+    "people": [],
+    "titles": []
+  },
+  "my_asks": {
+    "asks": [],
+    "limit": {
+      "four_k": {
+        "movie": "bool",
+        "show": "bool"
+      },
+      "movies": {
+        "left": "number",
+        "no_limit": "bool",
+        "per_week": "number",
+        "used": "number"
+      },
+      "music": {
+        "left": "number",
+        "no_limit": "bool",
+        "per_week": "number",
+        "used": "number"
+      },
+      "no_limit": "bool",
+      "pick_many": "bool",
+      "qualities": {
+        "movie": [
+          {
+            "extra": "bool",
+            "id": "string",
+            "name": "string",
+            "pick_rules_id": "number"
+          }
+        ],
+        "show": [
+          {
+            "extra": "bool",
+            "id": "string",
+            "name": "string",
+            "pick_rules_id": "number"
+          }
+        ]
+      },
+      "shows": {
+        "left": "number",
+        "no_limit": "bool",
+        "per_week": "number",
+        "used": "number"
+      }
+    }
+  },
+  "search_titles": {
+    "metadata_unavailable": "bool",
+    "more": [],
+    "more_movies": [
+      {
+        "cinema_date": "string",
+        "digital_date": "string",
+        "ids": {
+          "imdb": "string",
+          "tmdb": "string"
+        },
+        "name": "string",
+        "never_add": "bool",
+        "original_language": "string",
+        "overview": "string",
+        "physical_date": "string",
+        "year": "number"
+      }
+    ],
+    "note": "string",
+    "query": {
+      "genres": [],
+      "name": "string",
+      "people": [],
+      "plain": "bool",
+      "text": "string",
+      "words": []
+    },
+    "titles": []
+  }
+}
